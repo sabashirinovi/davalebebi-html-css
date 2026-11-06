@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#">
+        <p class="brand">ABC solution</p>
+        <h1>service request form</h1>
+
+
+        <h2>customer information</h2>
+        <div class="row">
+            <div class="field">
+                <label for="name">customer name</label>
+                <input type="text" id="name" name="name">
+            </div>
+            <div class="field">
+                <label for="phone">contact number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+        </div>
+        <div class="row">
+            <div class="field">
+                <label for="address">home address</label>
+                <input type="text" id="address" name="address">
+            </div>
+            <div class="field">
+                <label for="email">email address</label>
+                <input type="email" id="email" name="email">
+            </div>
+        </div>
+        <h2>service request details</h2>
+        <h3>requested</h3>
+        <div class="radio">
+            <label><input type="radio" name="service" value="repair">repair</label>
+            <label> <input type="radio" name="service" value="maintenance">maintenance</label>
+            <label><input type="radio" name="service" value="installation">installation</label>
+            <label><input type="radio" name="service" value="other">other</label>
+        </div>
+        <div class="field">
+            <label for="description">description of service requested</label>
+            <textarea id="description" rows="3"></textarea>
+        </div>
+        <div class="field">
+            <label for="datetime">data and time requested</label>
+            <input type="date" id="datetime" name="datetime">
+        </div>
+        
+        <div class="radio-2">
+            <h3>urgency level</h3>
+            <label><input type="radio" name="service" value="low">low</label>
+            <label> <input type="radio" name="service" value="medium">medium</label>
+            <label><input type="radio" name="service" value="high">high</label>
+            <label><input type="radio" name="service" value="emergency">emergency</label>
+        </div>
+        <h2>approval</h2>
+        <div class="row">
+            <div class="field field-top">
+                <label for="applicant">applicant name</label>
+                <input type="text" id="applicant" name="applicant">
+            </div>
+             <div class=" field field-top">
+            <label for="submission">request submission date </label>
+            <input type="date" id="submission" name="submission">
+        </div>
+        </div>
+        <h2>service personal</h2>
+        <div class="row">
+            <div class="field">
+                <label for="completed">completed by:</label>
+                <input type="text" id="completed" name="completed">
+            </div>
+            <div class="field">
+                <label for="date">date:</label>
+                <input type="date" id="date" name="date">
+            </div>
+        </div>
+        <div class="row">
+            <div class="field">
+                <label for="approved">approved by:</label>
+                <input type="text" id="approved" name="approved">
+            </div>
+            <div class="field">
+                <label for="date">date</label>
+                <input type="date" id="date" name="date">
+            </div>
+
+    </form>
+</body>
+</html>
