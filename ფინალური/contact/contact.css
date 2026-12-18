@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", serif;
+   
+}
+
+section{
+    padding:60px 0 ;
+}
+.container{
+    max-width: 1444px;
+    width: 100%;
+    margin:0 auto;
+    padding: 0 16px;
+}
+
+
+header {
+    background-color:#74C69D;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+nav ul li{
+    display: inline-block;
+    margin-left: 16px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+ul li a:hover{
+    animation: rainbow 2s  infinite;
+}
+@keyframes rainbow {
+    0%{color: red;}
+    20%{color: orange;}
+    40%{color: yellow;}
+    60%{color: lime;}
+    80%{color: blue;}
+    100%{color: violet;}
+}
+
+
+
+
+
+
+
+.two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    gap: 55px;
+}
+.two .text{
+    max-width: 441px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.text h1{
+    font-size: 40px;
+    color:#000000;
+    margin-bottom: 25px;
+}
+.text p{
+    font-size: 20px;
+    color:#000000BF;
+    margin-top: 25px;
+}
+
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 350px;
+   
+    width: 100%;
+}
+label{
+    font-size: 20px;
+    margin-bottom: 6px;
+    display: block;
+}
+input,textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+}
+textarea{
+   height: 90px;
+}
+button{
+    padding: 14px;
+    background: #212529;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.map iframe{
+    max-width: 1180px;
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+}
+
+
+/* footer */
+footer{
+    background-color: #74C69D;
+    padding: 20px 40px;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+.icon{
+    display: flex;
+    gap: 15px;
+}
+.icon i{
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+
+@media screen and (max-width:768px) {
+      section{
+        padding: 40px 0;
+    }
+
+
+    header.container{
+        flex-direction: column;
+        gap: 16px;
+    }
+
+
+    nav ul{
+        text-align: center;
+    }
+    nav ul li{
+        margin: 0 8px;
+    }
+    .text h1{
+        font-size: 32px;
+    }
+    .text p{
+        font-size: 18px;
+    }
+    .contact-form{
+        max-width: 100%;
+    }
+    .map iframe{
+        height: 320px;
+    }
+    .footer-container{
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+}
